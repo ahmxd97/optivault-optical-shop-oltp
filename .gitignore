@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+optivault-app/node_modules/
+optivault-app/client/node_modules/
+
+# Environment & Secrets (contains local PostgreSQL password)
+.env
+optivault-app/.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
